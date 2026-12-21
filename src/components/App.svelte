@@ -34,6 +34,10 @@
 	}
 </script>
 
+<svelte:head>
+	<title>resume dec 2026</title>
+</svelte:head>
+
 <!-- Remove this is you does not want Kofi widget on your site -->
 <!-- {#if intro.github == 'narze'}
 	<Kofi name={intro.github} />
