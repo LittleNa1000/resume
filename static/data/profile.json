@@ -193,13 +193,13 @@
 			"years": ["Aug 2025", "Present"],
 			"details": [
 				"Took end-to-end ownership of features in Ximpler, an AI-integrated testing platform that has run 58K+ tests and is used by GSB, SCB TechX, Krungsri Nimble, and internally at Playtorium. Used React, Redux, Antd, Express.js, Postgres, Playwright, and Appium.",
+				"Expanded Ximpler's web testing capabilities by publishing a Chrome Extension integrated with the platform using React, Antd, and WXT, and standardized releases and versioning with a CI script that publishes builds to GitLab.",
 				"Improved usability and efficiency by implementing a Locator System with SQL transactions, and real-time updates and feedback using SSE, WebSocket, and database triggers.",
-				"Automated database migrations in local, test, and production environments using a CLI script, reducing time and human errors.",
-				"Improved team and AI tools collaboration by authoring CLAUDE.md and SKILLS.md then shared among team members as project guidelines.",
 				"Reduced redundant data fetching and improved performance by implementing query caching and refetch optimization using React Query.",
-				"Enabled secure authentication by developing Azure Active Directory login flow.",
-				"Contributed to cross-functional team through system design, implementation, and maintain quality under code review and SonarQube scans.",
-				"Expanded Ximpler’s web testing capabilities to B2C users by publishing a Chrome Extension integrated to the platform using React, Antd, and WXT, and standardized releases and versioning with a CI script that publishes builds to GitLab."
+				"Enabled secure authentication by developing an Azure Active Directory login flow.",
+				"Automated database migrations in local, test, and production environments using a CLI script, reducing time and human error.",
+				"Improved team and AI tools collaboration by authoring CLAUDE.md and SKILLS.md. Shared among team members as project guidelines.",
+				"Contributed to a cross-functional team through system design, implementation, and maintaining quality by code review and SonarQube scans."
 			],
 			"hide": false
 		},
