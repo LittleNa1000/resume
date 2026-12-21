@@ -8,6 +8,7 @@
 	import FeaturedAward from './FeaturedAward.svelte';
 
 	let profile: IProfileResp;
+	let splitTitles = false;
 
 	$: dataLink = `${sourceLink}/blob/main/static/data/profile.json`;
 	$: ({
@@ -50,6 +51,14 @@
 	<p>You can click at any sections or lines hide some information before printing.</p>
 	<a href={sourceLink} target="_blank" rel="noopener">[Source]</a>
 	<a href={dataLink} target="_blank" rel="noopener">[Data]</a>
+	<button
+		type="button"
+		aria-pressed={splitTitles}
+		on:click={() => (splitTitles = !splitTitles)}
+		class="ml-2 underline"
+	>
+		{splitTitles ? 'Split titles' : 'Combined titles'}
+	</button>
 </header>
 
 <main class="text-center p-4 m-0 md:m-8 xl:mx-auto max-w-screen-xl">
@@ -78,7 +87,9 @@
 
 	<section>
 		<Hideable>
-			<h2 class="text-2xl uppercase text-left">Technologies and Languages</h2>
+			<h2 class="text-2xl uppercase text-left">
+				{splitTitles ? 'Skills' : 'Skills and Certifications'}
+			</h2>
 			<hr />
 			<ul class="text-left list-disc pl-8">
 				{#each technologies as tech}
@@ -116,7 +127,9 @@
 
 	<section>
 		<Hideable>
-			<h2 class="text-2xl uppercase text-left">Projects</h2>
+			<h2 class="text-2xl uppercase text-left">
+				{splitTitles ? 'Projects' : 'Projects and Awards'}
+			</h2>
 			<hr />
 
 			<ul class="text-left list-disc pl-8">

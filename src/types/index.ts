@@ -44,6 +44,7 @@ export interface IWorkExperience {
 	url: string;
 	years: string[];
 	details: string[];
+	hide?: boolean;
 }
 
 export interface IEducation {

@@ -9,41 +9,54 @@
 		"location": "Bangkok, Thailand",
 		"website": ""
 	},
-	"summary": "Software developer experienced in designing and building web apps, APIs, microservices, and LINE OAs. Delivered multiple production systems with real users and measurable impact. Comfortable working with product owners, PMs, UX/UI designers, and QAs. Familiar with Agile methodology, Git, unit tests, and CI/CD workflows. Seeking to create real-world value while growing in a tech career path through solving challenging problems.",
+	"summary": "Software developer experienced in production web apps, APIs, microservices, and LINE OAs, with real users and measurable impact. Familiar with cross-functional teams, Agile methodology, Git, unit tests, and CI/CD workflows. Seeking to create real-world value through solving challenges.",
 	"projects": [
 		{
 			"name": "KhunLook Mobile App",
-			"details": "Developed API routes using Fastify and designed MySQL database schema for streaks and badges system in KhunLook, an app to help parents monitor children's growth and well-being since birth with 500,000+ downloads. In collaboration with the Ministry of Public Health and other universities.",
+			"details": "A child growth and well-being tracker with 500,000+ downloads, developed in collaboration with the Ministry of Public Health and universities. Built API routes with Node.js and Fastify. Designed MySQL schemas for its streaks and badges system.",
 			"url": "play.google.com/store/apps/details?id=hda.app.khunlook",
 			"hide": false
 		},
 		{
 			"name": "Meet & Feat",
-			"details": "Developed user and authentication microservice for Meet & Feat, a platform for attending events and clubs in Chula. Demoed and presented to instructors as a term project, resulting in an A grade. Made with NestJS, Drizzle, and Google OAuth. Deployed on GCP.",
+			"details": "Developed user microservice with Google OAuth for a platform for attending events and clubs in Chula. Demoed and presented to instructors as a term project, resulting in an A grade. Made with Node.js, NestJS, Drizzle, and PostgreSQL. Deployed on GCP.",
 			"url": "",
 			"hide": false
 		},
 		{
 			"name": "Action Plan Announcer LINE Chatbot",
-			"details": "Chatbot for announcing the action plan in a long large-scale event. Used by 120+ staff during an actual event, resulting in an increased accuracy of executing tasks on time. Made with Node, Express, Next.js, Tailwind, MongoDB, and LINE SDK. Deployed on Vercel, GCP, and Mongo Atlas.",
+			"details": "Improved on-time task execution accuracy for 120+ staff at a large-scale university event. Built with Node, Express, Next.js, Tailwind, MongoDB, and LINE SDK. Deployed on Vercel, GCP, and Mongo Atlas.",
 			"url": "liff.line.me/2002455936-4ejKkNNz",
 			"hide": false
 		},
 		{
 			"name": "Larngear Camp Website",
-			"details": "Maintain the website and the production database with 3,400+ registered users. Developed new features using PostgreSQL, Spring, and React.",
+			"details": "Maintained the website and the production database with 3,400+ registered users. Added new input forms in the user profile page. Used PostgreSQL, Spring, and React.",
 			"url": "larngear.org",
 			"hide": false
 		},
 		{
-			"name": "Nong Little LINE Chatbot",
-			"details": "Gemini-Powered Chatbot that replies positive message based on input and sends daily motivational quote to support mental health. Made with FastAPI (Python) and LINE SDK.",
+			"name": "Intania Run Website",
+			"details": "Gained 4,200+ registrants. Developed SQL schema and API with input validation. Used Express, Postgres, and Prisma.",
 			"url": "",
 			"hide": false
 		},
 		{
+			"name": "Nong Little LINE Chatbot",
+			"details": "Supports mental health by replying user positively and sends daily motivation quote. Used Python and LINE SDK.",
+			"url": "",
+			"hide": false
+		},
+
+		{
+			"name": "Skillbridge",
+			"details": "Implemented email/password and Google sign-in authentication. Built PromptPay checkout and user profile page. Part-time jobs marketplace for hirers and students. Used Typescript, Next.js, NextAuth, Tailwind, PostgreSQL, and AWS S3.",
+			"url": "skillbridge-soei.vercel.app",
+			"hide": false
+		},
+		{
 			"name": "Byenior",
-			"details": "Website for sending and receiving customizable letters between Intania 104 students. Made with Typescript, Bun, Next.js, Tailwind, NextAuth, Supabase, Prisma, and Google OAuth. Deployed on Vercel.",
+			"details": "Website for sending and receiving customizable letters between Intania 104 students. Made with Typescript, Bun, Next.js, Tailwind, NextAuth, PostgreSQL, Prisma, and Google OAuth. Deployed on Vercel.",
 			"url": "byenior.chula.engineering",
 			"hide": false
 		},
@@ -52,12 +65,6 @@
 			"details": "Led a team of developers to develop an interactive website for users to overcome self-doubt. Animations, transitions, sounds, and interactive minigames is integrated. Made with Bun, Next.js, Tailwind, and Framer Motion. Deployed on Vercel.",
 			"url": "magic-within.vercel.app",
 			"hide": true
-		},
-		{
-			"name": "Skillbridge",
-			"details": "Website for finding part-time jobs for students with a complete user flow starting from applying to receive wages. Made with Typescript, Node, Next.js, Tailwind, NextAuth, PostgreSQL, and AWS S3",
-			"url": "skillbridge-soei.vercel.app",
-			"hide": false
 		},
 		{
 			"name": "QAIR",
@@ -73,9 +80,21 @@
 		},
 		{
 			"name": "RPG Chess",
-			"details": "A 2D desktop game where chess pieces have HP and various abilities implemented using OOP and multi-threading. Demoed and presented to instructors as a final term project, resulting in an A grade. Made with Java and JavaFX.",
+			"details": "A 2D desktop game implemented using OOP and multi-threading. Demoed and received A as final grade. Used Java and JavaFX.",
 			"url": "",
-			"hide": true
+			"hide": false
+		},
+		{
+			"name": "Winner in Gosoft Retail Tech Hackathon (StoreBrain)",
+			"details": "Received 70K THB in total prize. AI agent analyzing customer hesitation and non-purchases in stores using CCTV and POS. Supervised tech feasibility.",
+			"url": "",
+			"hide": false
+		},
+		{
+			"name": "Winner in LINE Hackathon (Shon-ma!)",
+			"details": "Received 100K THB in total prize. Gained 50+ users during the demo and interviewed in the official podcast and a Medium blog. A dating app for customers in bars and pubs using LINE Beacon. Used Express, Next.js, Firebase, and LINE SDK.",
+			"url": "",
+			"hide": false
 		}
 	],
 	"featuredAwards": [
@@ -142,6 +161,10 @@
 	],
 	"technologies": [
 		{
+			"section": "Certifications:",
+			"details": "AWS Academy Cloud Architecting (2025), Certified in Cybersecurity (2025), TOEIC 955 (2025)"
+		},
+		{
 			"section": "Languages:",
 			"details": "Python, TypeScript, SQL, Go, HTML, CSS, JavaScript, C/C++, Java, Apps Script"
 		},
@@ -159,7 +182,7 @@
 		},
 		{
 			"section": "Other:",
-			"details": "OOP, Data Structures & Algorithms, REST API, gRPC, WebSocket, OAuth"
+			"details": "OOP, Data Structures & Algorithms, REST API, gRPC, WebSocket, OAuth, MCP, unit testing"
 		}
 	],
 	"workExperiences": [
@@ -169,14 +192,16 @@
 			"url": "https://playtorium.co.th",
 			"years": ["Aug 2025", "Present"],
 			"details": [
-				"Took end-to-end ownership of features in Ximpler, an AI-integrated testing platform used by GSB, SCB TechX, Krungsri Nimble, and internally at Playtorium, improving usability and efficiency by implementing test recorder and runner, Locator System with SQL transactions and real-time updates and feedbacks using SSE, WebSocket, and database triggers. Using React, Redux, Antd, Express.js, Postgres, Playwright, and Appium.",
+				"Took end-to-end ownership of features in Ximpler, an AI-integrated testing platform that has run 58K+ tests and is used by GSB, SCB TechX, Krungsri Nimble, and internally at Playtorium. Used React, Redux, Antd, Express.js, Postgres, Playwright, and Appium.",
+				"Improved usability and efficiency by implementing a Locator System with SQL transactions, and real-time updates and feedback using SSE, WebSocket, and database triggers.",
 				"Automated database migrations in local, test, and production environments using a CLI script, reducing time and human errors.",
-				"Improved team and AI tools collaboration by authoring CLAUDE.md and SKILLS.md as project guidelines.",
+				"Improved team and AI tools collaboration by authoring CLAUDE.md and SKILLS.md then shared among team members as project guidelines.",
 				"Reduced redundant data fetching and improved performance by implementing query caching and refetch optimization using React Query.",
 				"Enabled secure authentication by developing Azure Active Directory login flow.",
-				"Contributed in a cross-functional team through feature ideation, system design, implementation, and code review to maintain quality.",
-				"Expanded Ximpler to B2C users by publishing a Chrome Extension integrated to the main platform using React, Antd, and WXT, and standardized releases and versioning with a CI script that publishes builds to GitLab."
-			]
+				"Contributed to cross-functional team through system design, implementation, and maintain quality under code review and SonarQube scans.",
+				"Expanded Ximpler’s web testing capabilities to B2C users by publishing a Chrome Extension integrated to the platform using React, Antd, and WXT, and standardized releases and versioning with a CI script that publishes builds to GitLab."
+			],
+			"hide": false
 		},
 		{
 			"position": "Software Developer (Freelance)",
@@ -186,7 +211,8 @@
 			"details": [
 				"Led development of the bilingual interactive website for The Missing Piece exhibition. Implemented animations, sounds, and feedback form.",
 				"Engaged 38K active users and reached 132K page views. Made with Astro, React, Tailwind, and Firebase. Deployed on Cloudflare."
-			]
+			],
+			"hide": false
 		},
 		{
 			"position": "Solution Engineer (Intern)",
@@ -197,7 +223,8 @@
 				"Contributed to audience data import function using Go within microservice architecture.",
 				"Built chat features for MyCustomer using Vue.js within microfrontend architecture. Monitored errors using Sentry.",
 				"Reduced security risk in LINE OA Plus by fixing input validation vulnerabilities."
-			]
+			],
+			"hide": false
 		},
 		{
 			"position": "Software Developer (Freelance)",
@@ -207,8 +234,9 @@
 			"details": [
 				"Developed Planner Hub for TCASter app. A study planner with personalized daily tasks, to-do lists, and weekly progress tracking.",
 				"Developed MyPathPlus for Learn Anywhere app. A customizable 3-year study planner with milestone tracker.",
-				"Ensure quality through unit testing via vitest. Made with React, MUI, NestJS, and GraphQL."
-			]
+				"Ensure quality through unit testing via vitest. Worked with UX/UI designers and product owners. Used React, MUI, NestJS, and GraphQL."
+			],
+			"hide": false
 		},
 		{
 			"position": "Cybersecurity Researcher (Intern)",
@@ -218,7 +246,8 @@
 			"details": [
 				"Received one of 3 intern funds from the institute to research Secure Software Development Surveying at Japan.",
 				"Categorized secure development practices, OWASP, and CWE guidelines based on implementation steps"
-			]
+			],
+			"hide": true
 		},
 		{
 			"position": "Software Developer (Intern)",
@@ -228,8 +257,9 @@
 			"details": [
 				"Contributed to building and testing Thai Stock Order and Thai Stock Account microservices using Go, MySQL, and RabbitMQ.",
 				"Developed new pages for the corporate web with dynamic content and responsive using React and MUI and tested using Cypress.",
-				"Worked in a cross functional team of developers, QA engineers, and product owners based on scrum and agile methodology"
-			]
+				"Worked in a cross functional team of developers, QA engineers, and product owners based on scrum and agile methodology."
+			],
+			"hide": false
 		}
 	],
 	"extracurricularActivities": [
