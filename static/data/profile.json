@@ -95,6 +95,18 @@
 			"details": "Received 100K THB in total prize. Gained 50+ users during the demo and interviewed in the official podcast and a Medium blog. A dating app for customers in bars and pubs using LINE Beacon. Used Express, Next.js, Firebase, and LINE SDK.",
 			"url": "",
 			"hide": false
+		},
+		{
+			"name": "Thailand Online Competitive Programming Contest",
+			"details": "Placed Top 32 out of 800+ contestants.",
+			"url": "",
+			"hide": false
+		},
+		{
+			"name": "Silver Medal in 16th Thailand Olympiad in Informatics",
+			"details": "ranked 11th out of 90 contestants. Participant in the 1st and 2nd IOI camps, ranked 8th out of 25 in the 1st camp. Competed using C/C++ and data structures and algorithms concepts.",
+			"url": "",
+			"hide": false
 		}
 	],
 	"featuredAwards": [
