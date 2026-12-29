@@ -13,7 +13,7 @@
 	"projects": [
 		{
 			"name": "KhunLook Mobile App",
-			"details": "A child growth and well-being tracker with 500,000+ downloads, developed in collaboration with the Ministry of Public Health and universities. Built API routes with Node.js and Fastify. Designed MySQL schemas for its streaks and badges system.",
+			"details": "A child growth and well-being tracker with 500,000+ downloads, developed in collaboration with the Ministry of Public Health and universities. Built API routes with Node.js and Fastify. Designed MySQL schemas for its streaks and badges system. Deployed on AWS.",
 			"url": "play.google.com/store/apps/details?id=hda.app.khunlook",
 			"hide": false
 		},
@@ -31,13 +31,19 @@
 		},
 		{
 			"name": "Larngear Camp Website",
-			"details": "Maintained the website and the production database with 3,400+ registered users. Added new input forms in the user profile page. Used PostgreSQL, Spring, and React.",
+			"details": "Maintained the website and the production database with 3,400+ registered users. Added new input forms in the user profile page. Used PostgreSQL, Spring, and React. Deployed on on-premise Kubernetes cluster as a docker image.",
 			"url": "larngear.org",
 			"hide": false
 		},
 		{
 			"name": "Intania Run Website",
 			"details": "Gained 4,200+ registrants. Developed SQL schema and API with input validation. Used Express, Postgres, and Prisma.",
+			"url": "",
+			"hide": false
+		},
+		{
+			"name": "ESC Project Tracker",
+			"details": "Led 6 developers and 2 designers as team and dev lead to ship an internal document progress tracker, from first commit to production. Led meetings, developed features, reviewed PRs,  and demoed to stakeholders. Used Next.js, tRPC, NestJS, and PostgreSQL.",
 			"url": "",
 			"hide": false
 		},
@@ -86,7 +92,7 @@
 		},
 		{
 			"name": "Winner in Gosoft Retail Tech Hackathon (StoreBrain)",
-			"details": "Received 70K THB in total prize. AI agent analyzing customer hesitation and non-purchases in stores using CCTV and POS. Supervised tech feasibility.",
+			"details": "Received 70K THB in total prize. AI agent analyzing customer hesitation and non-purchases in stores. Supervised tech feasibility and implementation. Pitched technical details to judges.",
 			"url": "",
 			"hide": false
 		},
@@ -204,7 +210,7 @@
 			"url": "https://playtorium.co.th",
 			"years": ["Aug 2025", "Present"],
 			"details": [
-				"Took end-to-end ownership of features in Ximpler, an AI-integrated testing platform that has run 58K+ tests and is used by GSB, SCB TechX, Krungsri Nimble, and internally at Playtorium. Used React, Redux, Antd, Express.js, Postgres, Playwright, and Appium.",
+				"Took end-to-end ownership of features in Ximpler, an AI-integrated testing platform that has run 58K+ tests and is used by GSB, SCB TechX, Krungsri Nimble, and internally at Playtorium. Used React, Redux, Antd, Express.js, Postgres, AWS, Playwright, and Appium.",
 				"Expanded Ximpler's web testing capabilities by publishing a Chrome Extension integrated with the platform using React, Antd, and WXT, and standardized releases and versioning with a CI script that publishes builds to GitLab.",
 				"Improved usability and efficiency by implementing a Locator System with SQL transactions, and real-time updates and feedback using SSE, WebSocket, and database triggers.",
 				"Reduced redundant data fetching and improved performance by implementing query caching and refetch optimization using React Query.",
@@ -221,8 +227,7 @@
 			"url": "https://themissingpiece.peachfulstudio.com",
 			"years": ["May", "Jun 2025"],
 			"details": [
-				"Led development of the bilingual interactive website for The Missing Piece exhibition. Implemented animations, sounds, and feedback form.",
-				"Engaged 38K active users and reached 132K page views. Made with Astro, React, Tailwind, and Firebase. Deployed on Cloudflare."
+				"Engaged 38K active users and reached 132K page views. Led the development using Astro, React, Tailwind, Firebase, and Cloudflare."
 			],
 			"hide": false
 		},
@@ -246,7 +251,7 @@
 			"details": [
 				"Developed Planner Hub for TCASter app. A study planner with personalized daily tasks, to-do lists, and weekly progress tracking.",
 				"Developed MyPathPlus for Learn Anywhere app. A customizable 3-year study planner with milestone tracker.",
-				"Ensure quality through unit testing via vitest. Worked with UX/UI designers and product owners. Used React, MUI, NestJS, and GraphQL."
+				"Ensured quality through unit testing via vitest. Worked with UX/UI designers and product owners. Used React, MUI, NestJS, and GraphQL."
 			],
 			"hide": false
 		},

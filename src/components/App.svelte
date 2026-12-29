@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { onMount } from 'svelte';
+	import { onMount, tick } from 'svelte';
 	import type { IProfileResp } from '../types';
 	import Hideable from './Hideable.svelte';
 	import Intro from './Intro.svelte';
@@ -9,6 +9,7 @@
 
 	let profile: IProfileResp;
 	let splitTitles = false;
+	let printTwoPages = false;
 
 	$: dataLink = `${sourceLink}/blob/main/static/data/profile.json`;
 	$: ({
@@ -32,6 +33,13 @@
 		const resp = await fetch('/data/profile.json');
 		return await resp.json();
 	}
+
+	async function printResume(twoPages: boolean) {
+		printTwoPages = twoPages;
+		splitTitles = twoPages;
+		await tick();
+		window.print();
+	}
 </script>
 
 <svelte:head>
@@ -45,9 +53,6 @@
 
 <header class="web-only text-center p-4 sm:p-6 bg-green-400 text-white w-screen">
 	<h1 class="text-4xl">Resumette</h1>
-	<h3>
-		<button on:click={() => window.print()} class="underline text-lg">[Print]</button>
-	</h3>
 	<p>
 		Printer-friendly standard résumé, any HTML tags with <code>web-only</code> CSS class will be hidden
 		on print.
@@ -61,11 +66,35 @@
 		on:click={() => (splitTitles = !splitTitles)}
 		class="ml-2 underline"
 	>
-		{splitTitles ? 'Split titles' : 'Combined titles'}
+		{splitTitles ? '1-page Version' : 'Full Version'}
 	</button>
 </header>
 
-<main class="text-center p-4 m-0 md:m-8 xl:mx-auto max-w-screen-xl">
+<div
+	role="group"
+	aria-label="Print options"
+	class="web-only fixed bottom-4 right-4 z-50 flex gap-2"
+>
+	<button
+		type="button"
+		on:click={() => printResume(false)}
+		class="rounded-full bg-green-600 px-5 py-3 font-semibold text-white shadow-lg"
+	>
+		Print as 1-page
+	</button>
+	<button
+		type="button"
+		on:click={() => printResume(true)}
+		class="rounded-full bg-green-600 px-5 py-3 font-semibold text-white shadow-lg"
+	>
+		Print
+	</button>
+</div>
+
+<main
+	class="text-center p-4 m-0 md:m-8 xl:mx-auto max-w-screen-xl"
+	class:print-two-pages={printTwoPages}
+>
 	<Intro {...intro} />
 
 	<section>
@@ -151,6 +180,8 @@
 			</ul>
 		</Hideable>
 	</section>
+
+	<span class="first-page-cutoff" aria-hidden="true"></span>
 
 	<section>
 		<Hideable>
@@ -263,6 +294,11 @@
 		}
 
 		:global(.web-only) {
+			display: none;
+		}
+
+		:global(main:not(.print-two-pages) .first-page-cutoff) ~ section,
+		:global(main:not(.print-two-pages) .first-page-cutoff) ~ footer {
 			display: none;
 		}
 
